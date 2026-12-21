@@ -127,7 +127,7 @@ This was not a comprehensive security audit, and binary assets were not scanned.
 
 ## Branding, Assets, and Licensing
 
-The owner reports permission for demo use of the images. Rights to use business-related branding and logos remain to be clarified.
+The owner reports organizer permission for demo use of images and the logo; the terms have not been independently verified.
 
 The accuracy of business-related claims, social proof, pricing, and other presented information has not been independently verified.
 
@@ -145,4 +145,4 @@ Web Design & Development
 
 GitHub: https://github.com/nareksimonyan005
 
-Initial private repository status: Images are included based on the owner's stated permission for demo use. The logo component is withheld pending rights clarification; a fresh clone may not build or reproduce the design until it is added.
+Initial private repository status: Images and the logo component are included based on the Project owner's reported permission from organizers for demo use. The terms have not been independently verified.
