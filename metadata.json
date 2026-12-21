@@ -1,0 +1,6 @@
+{
+  "name": "Balance Sport Complex",
+  "description": "Demo website for Balance Sport Complex — a gym, pool, and spa in the heart of Yerevan, Armenia.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
