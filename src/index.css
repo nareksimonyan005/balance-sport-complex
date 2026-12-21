@@ -1,0 +1,61 @@
+@import "tailwindcss";
+
+@theme {
+  --color-balance-green: #1F5A32;
+  --color-balance-green-hover: #23703C;
+  --color-balance-accent: #3DBE5C;
+  --color-balance-black: #111111;
+  --color-balance-offwhite: #F2F0EB;
+  --color-balance-white: #FFFFFF;
+  --font-sans: "Manrope", "Noto Sans Armenian", ui-sans-serif, system-ui, -apple-system, sans-serif;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: #FFFFFF;
+    color: #111111;
+    font-size: 16px;
+    line-height: 1.5;
+    scroll-behavior: auto;
+    scroll-padding-top: 64px;
+  }
+
+  @media (min-width: 768px) {
+    html {
+      scroll-padding-top: 72px;
+    }
+  }
+
+  body {
+    margin: 0;
+    background-color: #FFFFFF;
+    color: #111111;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}
+
+/* Subtle static brand textures (no animations or transitions) */
+.texture-green-stripes {
+  background-image: repeating-linear-gradient(
+    -45deg,
+    rgba(31, 90, 50, 0.04) 0px,
+    rgba(31, 90, 50, 0.04) 2px,
+    transparent 2px,
+    transparent 18px
+  );
+}
+
+.texture-green-dots {
+  background-image: radial-gradient(
+    rgba(61, 190, 92, 0.14) 1.5px,
+    transparent 1.5px
+  );
+  background-size: 18px 18px;
+}
+
+.watermark-balance {
+  color: transparent;
+  -webkit-text-stroke: 2px rgba(255, 255, 255, 0.045);
+}
